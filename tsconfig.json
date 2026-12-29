@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"target": "es6",
+		// "outDir": "js-build",
+		"inlineSourceMap": true,
+		"typeRoots": ["node_modules/@types"],
+		"newLine": "LF",
+		"removeComments": true,
+	}
+}

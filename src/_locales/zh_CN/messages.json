@@ -1,0 +1,14 @@
+{
+	"extensionName": {
+		"message": "闪弹快搜"
+	},
+	"extensionDescription": {
+		"message": "通过弹窗快速搜索：现代玻璃弹窗、页内搜索/页内翻译/页内AI对话，还可自定义你喜爱的搜索引擎！"
+	},
+	"commandOpenPopup": {
+		"message": "打开弹窗（需先选中文本）"
+	},
+	"commandToggleAutoPopup": {
+		"message": "在“自动”与“仅键盘”弹出方式之间切换"
+	}
+}

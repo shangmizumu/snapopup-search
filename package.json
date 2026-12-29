@@ -1,0 +1,30 @@
+{
+  "name": "snapopup-search",
+  "version": "4.0.1",
+  "private": true,
+  "description": "Snapopup Search is a Firefox and Chrome extension that lets you quickly search for selected text with a modern popup, inline results panel and clean clipboard copy.",
+  "main": "swift-selection-search.js",
+  "scripts": {
+    "build:firefox": "node scripts/build.mjs firefox",
+    "build:chrome": "node scripts/build.mjs chrome",
+    "package:firefox": "node scripts/build.mjs firefox --zip",
+    "package:chrome": "node scripts/build.mjs chrome --zip",
+    "test": "node --test tests/*.test.mjs",
+    "test:chrome": "node tests/chrome-integration.mjs"
+  },
+  "author": "Snapopup Search contributors",
+  "contributors": ["Daniel Lobo (original Swift Selection Search)", "haukist (Snappy Selection Search fork)"],
+  "license": "MIT",
+  "dependencies": {
+    "@types/firefox-webext-browser": "^82.0.0",
+    "typescript": "^4.1.2",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "@kyralabs/m3e-css": "^1.8.0",
+    "@kyralabs/m3e-tokens": "^1.8.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.3",
+    "playwright": "^1.65.0"
+  }
+}

@@ -1,0 +1,12 @@
+# ignore these files
+Thumbs.db
+.vscode
+/node_modules
+*.js
+
+# but not these files
+!/src/libs/*
+!/src/res/msg-pages/*.js
+
+/dist/
+/test-results/

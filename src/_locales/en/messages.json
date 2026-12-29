@@ -1,0 +1,14 @@
+{
+	"extensionName": {
+		"message": "Snapopup Search"
+	},
+	"extensionDescription": {
+		"message": "Quick search via popup: a modern glass popup, in-page search, in-page translation and in-page AI chat, plus custom favourite search engines!"
+	},
+	"commandOpenPopup": {
+		"message": "Open the popup (if text is selected)"
+	},
+	"commandToggleAutoPopup": {
+		"message": "Switch popup opening behaviour between \"Auto\" and \"Keyboard-only\""
+	}
+}
