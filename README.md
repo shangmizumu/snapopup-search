@@ -1,5 +1,7 @@
 # Snapopup Search
 
+[中文](./README.zh-CN.md) / [English](./README.md)
+
 Snapopup Search is a Firefox and Chrome extension that lets you search for selected text with a modern glass popup, an inline results panel and a clean clipboard copy that matches what the browser itself would copy.
 
 It is a fork of [Snappy Selection Search](https://github.com/haukist/snappy-selection-search) by haukist, which is itself a fork of [Swift Selection Search](https://github.com/CanisLupus/swift-selection-search) by Daniel Lobo. All three are released under the MIT license (see `LICENSE`). Snapopup Search is a separate add-on with its own name and add-on ID and is not affiliated with either upstream project. The original project's development is on an indefinite break and it does not accept pull requests; see [issue #230](https://github.com/CanisLupus/swift-selection-search/issues/230).
